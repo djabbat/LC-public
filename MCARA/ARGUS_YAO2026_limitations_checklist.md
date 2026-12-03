@@ -5,6 +5,8 @@
 **Мастер-анализ:** `~/Desktop/Services/docs/ANALYSIS_2026-11-11_ARGUS_Systems_Analysis_Yao_Ming.md`
 **Назначение:** превратить готовый критический разбор внешнего автора (CAS) в **план закрытия возражений** для ARGUS-OS1/OS3 и грантовых заявок (CIRCBIO-07, EIC Pathfinder, StemEntropy). Это те возражения, которые выдвинет рецензент; закрываем заранее.
 
+**🆕 2026-11-26 — готовые грантовые текстовые блоки:** для cover letters CIRCBIO-07/EIC подготовлен файл `LC/MCARA/ARGUS_grant_paragraph_centrosome_amplification_2026-11-26.md` (Block A = rationale по амплификации центросом; Block B = safety для лиминации CEDAR; Block C = таблица readout'ов; верифицированные PMID). Источник — `docs/ANALYSIS_2026-11-26_CentrioleDuplication_Controls_Sluder_Song.md` + `EVIDENCE.md` (блок NEW 2026-11-26).
+
 **Легенда статуса:** ⬜ не начато · 🟡 частично · ✅ закрыто в дизайне/тексте · 📌 требует решения Джабы
 
 ---
@@ -18,7 +20,7 @@
 |---|---|---|
 | В OS1-дизайне/протоколе зафиксировать явное определение «возраста» (= assembly state + PCM-набор, НЕ PTM-нагрузка) и его границу применимости | `LC/MCARA/ARGUS_TRD_v0.9b.md`, ARGUS-OS1 протокол | ⬜ |
 | В OS2 (RPE1, mammalian) включить **PTM-маркеры возраста**: тубулин-PTM, Odf2, Cep164 — как независимые age/state-ридауты (это уже предложено Yao §7.2) | ARGUS-OS2 дизайн | ✅ **ДИЗАЙН-ДОК СОЗДАН 2026-11-11**: `LC/MCARA/ARGUS_OS2_PTM_readouts.md` (панель Cep164+Odf2+полиглутамилирование, H1–H3, scale-дискриминатор) |
-| В грантовой заявке — явная секция «обобщение OS1→mammal — это инференция, а не находка» (де-риск) | CIRCBIO-07 / EIC cover letters | ⬜ |
+| В грантовой заявке — явная секция «обобщение OS1→mammal — это инференция, а не находка» (де-риск) | CIRCBIO-07 / EIC cover letters | 📌 готовые блоки: `ARGUS_grant_paragraph_centrosome_amplification_2026-11-26.md` (Block A/B/C + PMID); вставить при сборке cover letter |
 | EM на эндпоинтах (структурная верификация) | ARGUS-OS1 пилот | 🟡 (частично в дизайне) |
 
 **Ссылка:** Woglar et al. 2022, *PLoS Biol* 20(9):e3001784. DOI 10.1371/journal.pbio.3001784
@@ -30,7 +32,7 @@
 |---|---|---|
 | В ARGUS-OS2/OS3 дизайн: **клональные линии** + явный протокол оценки иммортальности (контроль кризиса/сененсценс-маркеры, кариотип, клональность) | ARGUS-OS2/OS3 | ✅ зафиксировано: OS2 — клональная стратегия и hTERT-дисклеймер в `ARGUS_OS2_PTM_readouts.md` (H1–H3); OS3 — см. `ARGUS_OS3_decision_tree.md` |
 | Связать с уже готовой статьёй «The Immortalization Phenomenon» (LH 2(6) `10.65649/0vx5zphn`) — трёхрукавный пререгистрированный эксперимент | `Services/publications/` Immortalization | ✅ (статья есть) |
-| В гранте: заявить «иммортальность тестируется клонально» как явный план | CIRCBIO-07 / EIC | 📌 вставить в cover letters |
+| В гранте: заявить «иммортальность тестируется клонально» как явный план | CIRCBIO-07 / EIC | 📌 вставить в cover letters; Block B (`ARGUS_grant_paragraph_centrosome_amplification_2026-11-26.md`) уже даёт safety-рамку (мониторинг de novo ре-сборки после Eliminate) |
 
 **Ссылка:** Shitova, Alpeeva & Vorotelyak 2024, *IJMS* 25(23):13054. DOI 10.3390/ijms252313054
 

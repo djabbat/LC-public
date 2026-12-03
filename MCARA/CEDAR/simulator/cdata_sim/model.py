@@ -171,6 +171,11 @@ class CEDARModel:
             pk = np.clip(pk, 0.02, 2.0)
 
             # --- centrosome number: amplification events + inheritance noise ---
+            # Numerical control of centriole number (one daughter per mother) is set by
+            # SAS-6/Plk4 balance and proteasomal APCCdh1-mediated decay of SAS-6
+            # (Song et al. 2008, Curr Opin Cell Biol, PMID 18840522; Strnad et al. 2007).
+            # Over-abundance of these factors (Plk4/SAS-6) -> >1 daughter per mother
+            # => numerical-control failure = the amplification event below (q_amp).
             q_amp = p.q_amp * (1.0 + 0.35 * au) * np.clip(1.5 - mf, 0.2, 2.0) * (1.0 + 0.5 * d)
             amp_event = rng.random(k) < q_amp
             nm = np.where(amp_event, nm * 2.0, nm)
